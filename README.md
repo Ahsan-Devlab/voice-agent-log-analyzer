@@ -2,7 +2,7 @@
 
 A machine learning web application that analyzes system logs to detect malicious cyber attacks using Support Vector Machines (SVM).
 
-🔗 **Live App Demo:** [PASTE_YOUR_STREAMLIT_URL_HERE]
+🔗 **Live App Demo:** [Voice Agent Log Analyzer](https://ml-project07-voice-agent-log.streamlit.app/)
 
 ## 🧠 Concepts Covered
 * **Support Vector Machine (SVM):** Classifying safe versus malicious network traffic by calculating the optimal decision boundary.
